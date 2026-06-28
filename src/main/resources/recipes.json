@@ -1,0 +1,24 @@
+[
+  {
+    "continent": "North America",
+    "countryState": "US",
+    "cuisine": "Southern Recipes",
+    "title": "Sweet Potato Pie",
+    "rating": 4.8,
+    "totalTime": 115,
+    "prepTime": 15,
+    "cookTime": 100,
+    "description": "Shared from a Southern recipe...",
+    "ingredients": [
+      "1 pound sweet potato",
+      "0.5 cup butter",
+      "1 cup sugar"
+    ],
+    "instructions": [
+      "Boil sweet potato",
+      "Preheat oven",
+      "Mix ingredients"
+    ],
+    "serves": "8 servings"
+  }
+]
